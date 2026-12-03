@@ -46,13 +46,13 @@ export const EXEC_BOARD: BoardMember[] = [
 export const BOARD: BoardMember[] = [
   {
     name: "Brayden Uglione",
-    position: "Education Director",
+    position: "Education Director and Mentorship Co-Director",
     major: "CS & Data Science",
     minor: "Math & Statistics",
     description1:
-      "A sophomore, this is Brayden's first year on the board, but he served as an intern for the year 2025-26.",
+      "Brayden is a sophomore joining the board for the first time after serving as a USACS intern during the 2025-26 year. This year, he is excited to make the parts of CS that classes don’t cover, like interviewing, research, and building a network, easy for every student to access, regardless of experience.",
     description2:
-      "Besides USACS, he is on the board of HackRU, and he loves playing basketball and spikeball.",
+      "Brayden also serves on the HackRU board as Head of Judging Operations and enjoys helping students as a Learning Assistant for Calculus II. He is interested in software development and data analytics, with a long-term goal of working in machine learning. Outside of tech, he loves playing basketball, spikeball, and golf.",
     imageSrc: "/profiles/brayden-r.png",
     isCoPresident: false,
   },
