@@ -116,4 +116,4 @@ To get the most out of your education, treat AI as a personalized tutor. If youâ
 
 In the industry, you *will* use AI tools like GitHub Copilot to generate code. However, senior engineers are valuable because they can verify that the AIâ€™s output is correct, secure, and efficient. You cannot verify what you do not understand, so it is still extremely important to learn the fundamentals in your classes.
 
-*Please let us know if anything is broken, needs to be updated, or if you have any feedback [here](https://forms.gle/Z9dsta8Hy4awvK2z5).*
+*Please let us know if anything is broken, needs to be updated, or if you have any feedback [here]([https://forms.gle/Z9dsta8Hy4awvK2z5](https://docs.google.com/forms/d/e/1FAIpQLSecSJ6Q9aq7nZ5mGtvq5m7kSFYi1VQYK-jW6yM9B71X7Lu0Gw/viewform?usp=header)).*
